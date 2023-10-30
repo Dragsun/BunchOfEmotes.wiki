@@ -1,11 +1,9 @@
-# This page is gonna be mainly gonna be to help you create your pack of emotes for the plugin
-
 **1-**<br/>
-Make a Unity project or use one that is already created both can work.<br/>
+Make a Unity project or use one that is already created, both can work.<br/>
 Then import the unity package that is located [here](https://github.com/Dragsun/BunchOfEmotes/releases/tag/unity)
 
 **2-**<br/>
-you should have a folder structure that ressemble this : 
+you should have a folder structure that ressembles this : 
 ```
 ∟ 📁 Editor
 ∟ 📁 BunchOfEmotes
@@ -15,9 +13,9 @@ Grab all the animations that you want to use and put them all into the `BunchOfE
 
 
 **3-**<br/>
-Click the build button.<br/>
+Click the build button located on the top of the window, near 'window'.<br/>
 ![image](https://github.com/Dragsun/BunchOfEmotes/assets/9285490/f7dbb1d7-44f2-4f4f-ab26-1d077148260b)<br/>
-And now your assets should be filled !<br/>
+And now your assets should be created!<br/>
 ![image](https://github.com/Dragsun/BunchOfEmotes/assets/9285490/5eeb6808-cd7e-49ba-aab2-545f9b268912)<br/>
 
 **4-**<br/>
@@ -27,4 +25,6 @@ into : <br/>
 `Bomb Rush Cyberfunk\Bomb Rush Cyberfunk_Data\StreamingAssets\Mods\BunchOfEmotes\Anims`<br/>
 
 **5-**<br/>
-You should now be set to get your new emotes in game !
+You should now be set to get your new emotes in game!<br/>
+To know how to use them reffer to [this page](https://github.com/Dragsun/BunchOfEmotes)
+
