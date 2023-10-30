@@ -1,6 +1,6 @@
 **1-**<br/>
 Make a Unity project or use one that is already created, both can work.<br/>
-Then import the unity package that is located [here](https://github.com/Dragsun/BunchOfEmotes/releases/tag/unity)
+Then import the unity package that is located on the [release page](https://github.com/Dragsun/BunchOfEmotes/releases/tag/unity)
 
 **2-**<br/>
 you should have a folder structure that ressembles this : 
