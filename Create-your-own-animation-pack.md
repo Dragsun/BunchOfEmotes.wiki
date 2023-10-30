@@ -5,7 +5,7 @@ Make a Unity project or use one that is already created both can work.<br/>
 Then import the unity package that is located [here](https://github.com/Dragsun/BunchOfEmotes/releases/tag/unity)
 
 **2-**<br/>
-you should have a folder that ressemble this : 
+you should have a folder structure that ressemble this : 
 ```
 ∟ 📁 Editor
 ∟ 📁 BunchOfEmotes
