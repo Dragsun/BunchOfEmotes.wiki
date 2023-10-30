@@ -11,7 +11,7 @@ you should have a folder that ressemble this :
 ∟ 📁 BunchOfEmotes
    ∟ 📁 Assets
 ```
-Grab all the animations that you want to use and put them all into `BunchOfEmotes`
+Grab all the animations that you want to use and put them all into the `BunchOfEmotes` folder
 
 
 **3-**<br/>
