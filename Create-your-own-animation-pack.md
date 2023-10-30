@@ -26,5 +26,5 @@ into : <br/>
 
 **5-**<br/>
 You should now be set to get your new emotes in game!<br/>
-To know how to use them reffer to [this page](https://github.com/Dragsun/BunchOfEmotes)
+To know how to use them refer to [this page](https://github.com/Dragsun/BunchOfEmotes)
 
