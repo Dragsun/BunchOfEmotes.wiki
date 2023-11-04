@@ -22,7 +22,7 @@ And now your assets should be created!<br/>
 Drop the file : <br/>
 `\Assets\BunchOfEmotes\Assets\bunchofemotes`<br/>
 into : <br/>
-`Bomb Rush Cyberfunk\Bomb Rush Cyberfunk_Data\StreamingAssets\Mods\BunchOfEmotes\Anims`<br/>
+`Bomb Rush Cyberfunk\BepInEx\plugins\BunchofEmotes\Anims`<br/>
 
 **5-**<br/>
 You should now be set to get your new emotes in game!<br/>
